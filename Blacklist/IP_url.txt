@@ -13,13 +13,10 @@ http://108.61.252.120/156/creamburngood.hta
 http://108.61.252.120/156/secured_stub.ps1
 http://109.248.151.144/Hennish.xsn
 http://109.248.151.144/bagGO169.bin
-http://129.121.148.240/24/powerful.hta
-http://129.121.148.240/24/veryperfect.js
 http://129.121.148.240/34/createbestthingsforme.hta
 http://129.121.148.240/34/weneedbestthingsforme.js
 http://129.121.148.240/img/pics/1.jpg
 http://129.121.148.240/img/pics/3.jpg
-http://129.121.148.240/img/secured_stub1.ps1
 http://130.94.33.223:8889
 http://144.172.69.30/ww/Fnebhcm.txt
 http://155.103.71.234/iddodbF.txt
@@ -31,10 +28,6 @@ http://178.16.54.15:80/link/AUL_32.bat
 http://185.29.10.102/zRVZRgnIWQzkRMbTfrq107.bin
 http://187.52.45.38:56932/RuntimeBroker.exe
 http://187.52.45.38:56932/netchk.exe
-http://192.177.111.148/72/cleaningproces.hta
-http://192.177.111.148/72/secured_stub.ps1
-http://192.177.111.148/84/goodkingson.hta
-http://192.177.111.148/84/secured_stub.ps1
 http://192.236.217.101/28/cleanerppc.hta
 http://192.236.217.101/28/wemadebst.js
 http://192.236.217.101/img/secure_stubz.ps1
@@ -133,6 +126,7 @@ http://cz239421.tw1.ru/pa/pa/
 http://cz239421.tw1.ru/pa/pa/infos.php
 http://cz239421.tw1.ru/pa/pa/send.php
 http://d33wubrfki0l68.cloudfront.net/a5538460-d875-4ae3-983d-43e15353a3eb/flowkey.html
+http://deznv.phoneslooney.de/y4r08
 http://dsfylgzzs.rother-bremen.de/py5zo166hkri104750oy4270qez8950a472151o0a26390/ee/v1/click
 http://ebook.ecoletra.com/index.php
 http://ejjqaghhto.rother-bremen.de/dia5tn166xwnv106777zs4270dai8950c502425t0s26395/ee/v1/click
@@ -140,7 +134,6 @@ http://email.recruiteze.com/ls/click
 http://epos.fmg.uva.nl/1ixhc
 http://epos.fmg.uva.nl/1ixhc?darcfvtzztfwyp=uiksuehacuutmjMWV6NmN0azAwcnhsdzAwNnI3aDB3MHQwMGMwNjg2ODk5aTJ4NA==
 http://epos.fmg.uva.nl/ZiW.t0Qr
-http://epos.fmg.uva.nl/ebiv
 http://freeworldpool.com
 http://freeworldpool.com/1.php
 http://gomescareerplans.com/docs
@@ -521,6 +514,7 @@ http://www.zukf.cc/be21/
 http://xggv.eu.cc/it
 http://xjmwy.mjt.lu/
 http://ygsksfydgnb.rother-bremen.de/ygo5wk166hquw105891bo4270itt8950y472182h0y25982/ee/v1/click
+http://yhjug.phoneslooney.de/1ajf1
 http://yzyfyi.rother-bremen.de/sxg5yr166aadz105461sl3993isa55600s493184w0l25978/ee/v1/click
 https://0jrtkgkk2z.eu.loclx.io/invoice/
 https://1-advertising.com/capaldo/daldin
@@ -571,7 +565,6 @@ https://6x61vggt.r.eu-west-1.awstrack.me/L0/https:%2F%2Fview.page%2Fp%2FJA0SLv/1
 https://74-152-64-8.cprapid.com/de/?167715
 https://7akxysltxx8f6juto0pzqt4jddaijbekfie9az.kaelanieves.com/GQPcCgBrhn
 https://7sevenways.kesug.com/anti3/1.php
-https://87r6hu5ww.protezione.app/INGIT/
 https://89.106.83.121
 https://89.106.83.151
 https://89.106.83.151:9134
@@ -590,12 +583,8 @@ https://a7db2b1d.klankman.eu/static/js/apicrypt.js?v=1783726908
 https://a7db2b1d.klankman.eu/submit-payment
 https://ablekids.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe
 https://ablekids.screenconnect.com/Bin/ScreenConnect.ClientSetup.msi
-https://acceditoscaniclientezimbra.weebly.com/
-https://acceditoscaniclientezimbra.weebly.com/ajax/apps/formSubmitAjax.php
 https://accessspecialonlinedirectory.com/documentspreviewsystem
-https://account-booking.vercel.app/
 https://account-customer-serviceid1736809.com/q
-https://account.institutes.vu/manifestations.aspx
 https://accountsvers1793330632680.0631591.meusitehostgator.com.br/pypl/ts/
 https://accountsvers1793330632680.0631591.meusitehostgator.com.br/pypl/ts/ping.php?page=index.php&t=1794818737856
 https://ad.doubleclick.net/pcs/click?adurl=///lbroit%252e5life%252eit/libero/login%252ephp?token=e6323282090936e3d80caf301c2a5b8e
@@ -685,6 +674,7 @@ https://api.telegram.org/bot8929534702:AAH_AyUDvPWFsbms1AGvtKq_CIBsRxOT6QE/sendM
 https://api.telegram.org/bot8948238383
 https://api.telegram.org/bot8972612014
 https://api.telegram.org/bot8972612014:AAFOjjHenCH_ROdizoGe4uFZYnSpcicIISM/
+https://api.telegram.org/bot9044636052
 https://api.telegram.org/bot9076887465:AAHze1dn_r0JKcxwyTzREtAT33PYUXsvSes/sendMessage
 https://api.telegram.org/bot9090690656:AAEwzW6sQYKK9F2hYoDcanJ1_SHQsuLZkHo/sendMessage
 https://api.telegram.org/bot9297822408
@@ -702,6 +692,12 @@ https://app.guzzo.be/api/heartbeat.php
 https://app.guzzo.be/loading
 https://app.guzzo.be/sms_code
 https://app.qawafil-eg.com/storage/registro.php
+https://app.siclave.pt/
+https://app.siclave.pt/api/heartbeat.php
+https://app.siclave.pt/api/redirect.php
+https://app.siclave.pt/email_code
+https://app.siclave.pt/loading
+https://app.siclave.pt/sms_code
 https://app.smartsheet.eu/b/form/01a212e449ef776ca61cb0620e5dea07
 https://app.wexko.homes/home/
 https://appacessousario.lebensimpulse.ch/
@@ -788,8 +784,6 @@ https://bobbytowing.com/network/index.html
 https://booking.vercel.app/
 https://booking.vercel.app/?account.booking.com/
 https://booklink.me/jump.php?sid=1&bid=1028520538&cid=687137235&key=aHR0cHM6Ly9zaG9ydHVybC5hdC9GRkFPbg==
-https://boskale.me/6CUwPq
-https://boskale.me/wlVS90
 https://boysa.eu.cc/consegna/
 https://boysa.eu.cc/consegna/index
 https://bpm-businessarea.com/web/
@@ -828,7 +822,6 @@ https://business.blueverify.workers.dev/live
 https://business.blueverify.workers.dev/live?/Italy/Euro
 https://businesscreditbuilderguru.com/
 https://butuanon.org/click
-https://buymusicplaza.store/
 https://bw1xfpsge.protezione.app/INGIT/
 https://c6.rynshield.com/
 https://cWVBDqAMUZIMQl8mT9ywgFTwzNJTNRRLdKq14Z0.kanukhides.com/WQJMKSDHqA
@@ -988,7 +981,6 @@ https://domini.gestionedominio.net/Q-gTWjK62vw&list=RDQ-gTWjK62vw&start_pay=1&t=
 https://domini.gestionedominio.net/Q-gTWjK62vw&list=RDQ-gTWjK62vw&start_pay=1&t=2262s84EcTxYlFfU&list=RD84EcTxYlFfU&start=1/main.php
 https://doorabldey.com/deAG0Zh4at_N6Bgz4xCWH3VqedtKpMOCmOQxb66wmpkNze1DxbvV8IsD41sqTa7sFNFt-3ovJu_6N5JytOdwPQ~~/2/57e896c2badc4a7690c512d65cafe1cc
 https://download-files.wixmp.com/ugd/09c1d5_e26700e8a17341bd964182609c7fcd92.txt
-https://download-files.wixmp.com/ugd/09c1d5_ee7010cd3f4848129bf8415ecc4474b6.txt
 https://drive.google.com/file/d/1WI2HT_H8rDR54dYdT6ruEW4cn_pkUbAP/view
 https://dry-bread-9188.ubakafrank8.workers.dev/
 https://dub.sh/UnKz3MZ
@@ -1048,6 +1040,8 @@ https://fascicolosanjtario.gov.it-portale-accedi-al-fascicolo.eu.cc/com.gcxrgunk
 https://fastdrv.charleneandshane.ca/dl/Intellectual_Compliance_Verification/14684c5553f1e229d7a4d66ac5384827?f=14684c5553f1e229d7a4d66ac5384827
 https://fattura-idm6387.com/s/90491c0f1998713f/aruba_main
 https://fattura-idm6387.com/s/90491c0f1998713f/aruba_send
+https://fb-verify-blue-checkmatk.netlify.app/home
+https://fb-verify-blue-checkmatk.netlify.app/live
 https://felixfuturenext.com/Epistemological/
 https://ffvfrmuerfzjyuoxcqggoofw.jumlamoon.com/Ytrj_A7k5f7WuVt9_xE0Vj1u7WIon4g2SbVMzlE3Jjhqd6PoxhaihRd36g
 https://files.catbox.moe/4d2k4e.js
@@ -1060,6 +1054,7 @@ https://fineco-com.portalcasac.com/index.html
 https://fineco-servizi.com/login
 https://firebasestorage.googleapis.com/v0/b/iooouuuyyiio.appspot.com/o/RT-N-MDRN-004%2FRA-2nd-3-oooommuunnm.html
 https://firebasestorage.googleapis.com/v0/b/iooouuuyyiio.appspot.com/o/RT-N-MDRN-004%2FRA3-loading.html
+https://firebasestorage.googleapis.com/v0/b/sugar-afabf.firebasestorage.app/o/Roundcudes.html
 https://firebasestorage.googleapis.com/v0/b/sugar-afabf.firebasestorage.app/o/mchsv5679h00001j.html
 https://firebasestorage.googleapis.com/v0/b/thtnwallnwdmn11.appspot.com/o/MY-WT-oommmnn.html
 https://fiscale.avviso.us.cc/it/
@@ -1092,7 +1087,6 @@ https://fvhi.delinearchitects.com/HYHR/ecad84d688d0f8990b2dc85b7035c5a0/send.php
 https://gbdhedyc.cc/apk/U4B1-ZNZU9S-KP1VA
 https://gbjbeed.r.af.d.sendibt2.com/tr/cl/
 https://general.yamanplus-ph.net/7acd96df-5105-4818-affe-646f8484d629
-https://getmenow.cc/spayexpress21/
 https://gggov.top/IT
 https://gggov.top/IT/
 https://gggov.top/IT/index
@@ -1134,7 +1128,6 @@ https://go.cb-cloud.com/
 https://go.evvnt.com/3931532-0
 https://go.vendoroo.ai/9cmhPA
 https://go.vendoroo.ai/MhZmTW
-https://go.vendoroo.ai/XJApNc
 https://go.vendoroo.ai/iMJ3Lx
 https://go.vendoroo.ai/ncrry4
 https://go.vendoroo.ai/rH1UYr
@@ -1255,9 +1248,6 @@ https://it.areariservata.ing/logino/en/login.php
 https://it.areariservata.ing/logino/home.php
 https://itaesdhl.buzz/it/
 https://itaesdhl.buzz/it/index
-https://italia-2026-id.mriagpos.com/ITALIA/CIAO/LGN/INDEX.php
-https://italia-2026-id.mriagpos.com/ITALIA/POST/LGN.php
-https://italia-2026.mriagpos.com/
 https://itit.fit/it
 https://itkilweb.spitex.ba/
 https://itkilweb.spitex.ba/api/submit-card
@@ -1314,6 +1304,7 @@ https://lamiconfermadapartedimps.eu/wegwuiefhunweiofundw
 https://lamiconfermadapartedimps.eu/wepwefiojksdnjweisdndsujwebnsdujwsdbn2378250
 https://lamiconfermadapartedimps.eu/weqhy83hbusdh88h23
 https://lamiconfermadapartedimps.eu/weriobobws7932bnwedu9sj
+https://lapshr1.shop/mrbill1/mrbill1.php
 https://late-cloud-6440.uploadfiles20027.workers.dev/raqzkgsf
 https://latrrcdfd.cc/apk/U4B1-ZNZU9S-KP1VA
 https://lbroit.5life.it/ajax/get_status.php
@@ -1429,6 +1420,7 @@ https://mineiicancry10june2026w2limilim.blogspot.com/atom.xml
 https://minesmillsus.com/4v/hjpzpj
 https://minesmillsus.com/common/login
 https://ministerodellaculturahomepage.gaussou.online/cultura/arssa/off.html
+https://mintrega.shop/antivirus_osle2/index_intl_ef.php
 https://minty-foamex.com/page/
 https://miravaconsultores.com/
 https://miravaconsultores.com/confirm-password.html
@@ -1458,6 +1450,8 @@ https://multinfo.online/3JRN80/itt/capture.php
 https://multinfo.online/3JRN80/itt/verifica.php
 https://museum-oqb5.rhywek.com/
 https://mybrt-go.eu.cc/it/
+https://myfranchiseman.com/
+https://myfranchiseman.com/submit-step2
 https://mypos.revisioneconto.com/
 https://mypos.revisioneconto.com/controllo_dati_page
 https://mypos.revisioneconto.com/controllo_finale
@@ -1533,7 +1527,6 @@ https://onedrive.live.com/personal/B349DED27239D350/Documents/banca/RICEZIONE-DI
 https://onedrive.live.com/personal/B349DED27239D350/Documents/banca/RICEZIONE-DI-BONIFICO-DELLA-BANCA-MONTE-DEI-PASCHI564547474.zip
 https://onedrive.new-projctdocz.cfd/
 https://openai-chatgpt-login.klaravirnich.com/
-https://openai-chatgpt-login.klaravirnich.com/Y4kH5Ow-w28g2Wr-TEWJVqQ/
 https://openai-chatgpt-login.klaravirnich.com/Y4kH5Ow-w28g2Wr-rxY3go5/
 https://openai-chatgpt-login.klaravirnich.com/Y4kH5Ow-w28g2Wr-sZUfhLd/index.php
 https://oqb.annuitylooks.com/V47wetU1Na/d5GKIybAIQpehBns8bALT6zYpSdJ1m
@@ -1564,6 +1557,8 @@ https://pagamtalias.ydns.eu/pagamit50/pagamit50/
 https://pagamtalias.ydns.eu/pagamit50/pagamit50/cc3d.php
 https://pagamtalias.ydns.eu/pagamit50/pagamit50/loading2.php
 https://pagamtalias.ydns.eu/pagamit50/pagamit50/logPosting/cc.php
+https://pagamtalias.ydns.eu/pagamit50/pagamit50/logPosting/log.php
+https://pagamtalias.ydns.eu/pagamit50/pagamit50/status.php
 https://pageopa.top/
 https://pageopa.top/index
 https://pagopa-ae.it.com/it/
@@ -1822,7 +1817,6 @@ https://qrco.de/bh5YA7
 https://qrcodeveloper.com/code/9i8qj1F-M6ibBpwp
 https://qrcodeveloper.com/code/CoV3xCC3t8utD2_C
 https://qrcodeveloper.com/code/CoV3xCC3t8utD2_C/
-https://qthbfuumq.protezione.app/INGIT/
 https://rathat.me
 https://rdw-infov.top/it/
 https://rdw-infov.top/it/index
@@ -2132,6 +2126,8 @@ https://sitground-us.mail-web-ssl.org/
 https://sitground-us.mail-web-ssl.org/4612814b3181a281d4f41b030dad49cc/Cart.html
 https://sitground-us.mail-web-ssl.org/4612814b3181a281d4f41b030dad49cc/config/to-us.php
 https://skivvysully.sbs/
+https://smallurl.nl/CcVwL
+https://smallurl.nl/OadyI
 https://smallurl.nl/esGlV
 https://smallurl.nl/vVjXR
 https://snipx.in/s/iu7kayl3
@@ -2187,6 +2183,7 @@ https://storage.googleapis.com/cloudeytfguymhdaa/li
 https://storage.googleapis.com/cloudeytjmjmjmymhdaa/li
 https://storage.googleapis.com/mnbvkj/2.html
 https://storage.googleapis.com/mnjurggftsdftst/lis
+https://storage.googleapis.com/xkj8-mxjy-iglk.n7e.xano.io/vault/VuvdNguk/8U4rTBA26rtMxeBL3dkmSKAvUbU/JFh5Bg../simplez.html
 https://storages.hangrykiddo.com/scl/fo/0/get/86tI623wdm4STMRhsUhczZHl78VKkKTqlk51JrI0rM-U-RAQM8LPEWXXO3PI945S/Protocollo_di_controllo_delle_diffusioni_web_e_allineamento_dati_REF-1F82D22C.zip
 https://store-pop-yyy2.mkc1.digitaloceanspaces.com/cloud_billing_v10z-3-trustcloudpay.html
 https://store-secure-vvv6.mkc1.digitaloceanspaces.com/
@@ -2198,6 +2195,7 @@ https://studiohouseproject.org.uk/PagoPA/ATAC/pa/infos.php
 https://studiohouseproject.org.uk/PagoPA/ATAC/pa/load.php?step=card
 https://stzaksv.click/check
 https://stzaksv.click/check/index
+https://submit-form.com/7jBhpLqPq
 https://subnewbosspt.top/zCNDRrmuWlH0x.html
 https://sufficientimposed.forum/
 https://suloskyexcavation.com/dikclvlpe/aplajulee/
@@ -2277,7 +2275,6 @@ https://uhu175e6.s3.amazonaws.com/93406a4a5e094ebcb4b06ed2c9416f9a_eh-uzMojd1Q9w
 https://uhu6d46e.s3.amazonaws.com/f8f8711ae0824ffb97e8df37397b5307_jUS8LwXllF3s83ys8xZlCQ.html
 https://uhud3281.s3.amazonaws.com/235d5a28bb3f474db2d17b2e26434ad2_bfBfcOlmfMRxPY4xqDx9gQ.html
 https://uhuee604.s3.amazonaws.com/c1b1f7361142419b897b6ef1497e6f5a_oWo7uRMhZ4BJuADV_X5rqA.html
-https://uhufc57b.s3.amazonaws.com/754b40dae19c4553a84ec9bceb6dec7c_kmnVP571LFbSAH1-rNvLrw.html
 https://unmodernizedfore.hair/
 https://unsubscribemetoday.com
 https://unusual-fuchsia-g9xbcd86.edgeone.dev/
@@ -2291,7 +2288,6 @@ https://urly.it/31gxvh
 https://urlz.fr/veEk
 https://utenti-inps-2026.it/
 https://utenti-lnps-2026.it/l
-https://utn.pl/ESINt
 https://valeris.buzz/
 https://vavillacesme.com/intes/Bot.php
 https://vavillacesme.com/it/
@@ -2427,8 +2423,6 @@ https://web.ztlricambi.com/98e992517e810698249b6f8333b4332a/otp_err.php
 https://web84.keliweb.com/cgi-sys/defaultwebpage.cgi
 https://webmail-sanita-toscana-it.vercel.app/
 https://webmailcpanelcleaner.remotemail.ai/api/twenty-nine.php
-https://webmails.up.railway.app/
-https://webmails.up.railway.app/login
 https://webserver-auth.b-cdn.net/
 https://website-ea83ecb8.hab.dnx.mybluehost.me/it/
 https://website-ea83ecb8.hab.dnx.mybluehost.me/it/?refresh=93.148.196.14
@@ -2470,6 +2464,10 @@ https://www.ape-italia.it/wp-includes/sitemaps/yowvprm/vlyipub/pnysaih/ARUPEC/pr
 https://www.app.guzzo.be/
 https://www.axeservertech.com/6CT5MPD/27KQBZNB/?sub1=rccd&sub2=28
 https://www.banzamarkt.com/
+https://www.billingopenai.com/mpQnVz-OTXqQfc/index.html
+https://www.billingopenai.com/mpQnVz-pANViWI/Assets/php/config/func.php
+https://www.billingopenai.com/mpQnVz-pANViWI/loading.php
+https://www.billingopenai.com/mpQnVz-pANViWI/login.php?lang=it
 https://www.brandvaluedtool.com/4RPJXCS/27KQBZNB/
 https://www.brt-bi.eu.cc/it
 https://www.brt-hv.eu.cc/it
@@ -2651,6 +2649,7 @@ https://www.nvit.us.cc/it/index
 https://www.nxit.us.cc/it
 https://www.nxit.us.cc/it/
 https://www.nxit.us.cc/it/index
+https://www.onlineresolut.com/wp-admin/products/new/mrsimple.php
 https://www.onlinesafetyall.com/2HSS8TK/
 https://www.onlinesafetyall.com/6RNXHT/2HSS8TK/
 https://www.onlinesafetyall.com/6RNXHT/2HSS8TK/?sub1=3079&sub2=71c19096d3a5495d8bc95433ea6626dd
