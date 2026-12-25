@@ -142,7 +142,6 @@ apk-da0a752b7e75-bb96a8a2ffa54619.cfj6nhe58pr.workers.dev
 apkdown1.lol
 app-fascicolosanitarioitaliano.online
 app-klarna.mesh-hamburg.de
-app.guzzo.be
 app.siclave.pt
 appaccesmanager.voestudi.com
 appacessousario.lebensimpulse.ch
@@ -233,6 +232,7 @@ boleto02.25plon34eglobalfacturaswspl.shop
 bomarkroyal.com
 bookingreg.fit
 bookkp.com
+bootstrap-f5c7.restdb.io
 boxvoipx.blogspot.com
 bpm-businessarea.com
 bpm-youapp.com
@@ -952,7 +952,6 @@ metaforbusiness.activate-badge.com
 meu-c2.com
 mfevrier80.workers.dev
 mfxxt.phoneslooney.de
-microsoftoffice365.integrationsnetz.de
 microsoftofice365.macrosoft
 microsoftofice365.macrosoft.ch
 midtcl.online
@@ -990,6 +989,7 @@ morellifinanziaria.org
 morelliitalia.ltd
 morelliitalia.org
 mosdel.pagamentohostserviziohpospaoiuekmocpmpsu.eu.cc
+mqlzhdc2j4tkh5wrxdrmcv7gxu0bexvj.lambda-url.us-east-2.on.aws
 mrtg.freeler.nl
 mseilronmdvs90340129.cfd
 msmfin.co.za
@@ -1016,17 +1016,14 @@ mywhc.ca
 n5zxgc8s.autos
 n6qsl2jmtrkhuvie1fub8i94bnwqprud96y8nsbj9k.jojosan993.com
 naipam.com
-nait.us.cc
 nami.ctrackmw.com
 nano.pdfdocumentacion.lat
 nanudesign.de
 nayomalawi.org
-ncit.us
 ndait.fit
 ndcit.fit
 ndeit.fit
 ndiit.fit
-ndit.us.cc
 nditc.fit
 nditi.fit
 ndlit.fit
@@ -1038,7 +1035,6 @@ ndtit.fit
 ndvit.fit
 ndzit.fit
 ndzwz2h59yiuuk0b0.s3.eu-central-1.amazonaws.com
-neit.us.cc
 netflix-pagamento-it.on-it-bex-le-id-it-eu-id.com
 neuro-cinnamon.net
 new-mmm7.sfo3.digitaloceanspaces.com
@@ -1101,9 +1097,6 @@ notifichedyn-etc.com
 notifycentral.eu
 notis-ys.com
 noveldesign.ru
-nrit.us.cc
-nsit.us.cc
-ntit.us.cc
 nuit-info.insa-cvl
 nuit-info.insa-cvl.fr
 nuraddeenisah8.wixsite.com
@@ -1112,7 +1105,6 @@ nusarayacipta.com
 nvit.us.cc
 nw126.top
 nwdcc.net
-nxit.us.cc
 nxqmvep.heartfelt.skin
 nyccumdumps.com
 nz5wcm76q9smnr2eqcxkw6bdchtdeygtc02voqasrj.stonerockdmca.com
@@ -1140,6 +1132,7 @@ osisteconsa.com
 ositiontrive-859.syd1.digitaloceanspaces.com
 osmbilgisayar.com
 otto88.site
+oudsighjvhbsiduvhbiusdygfiuasbsafcds.blogspot.com
 ouhadervndez.justns.ru
 oummm.expresscargas.com
 outerbss.com
@@ -1168,6 +1161,7 @@ pagopat.my
 pagopi.us.cc
 pagopr.us.cc
 pagopsit.my
+pagopt.us.cc
 pagp.my
 pahais.b-cdn.net
 painel.licitapasso
@@ -1228,7 +1222,6 @@ pgopa.my
 phimsexsub.tel
 phoneslooney.de
 php-pagopa-italie.wasmer.app
-php-paypal-rimborso.wasmer.app
 phyticnascent.cfd
 pinit.eth.limo
 pjud-cl.lat
@@ -1386,7 +1379,6 @@ salaktoto.sbs
 salamasave.my.id
 samsungpromotions.com
 sanitarias.cam
-sanitarla.us.cc
 sanltaria.cam
 santander.ativarmodulo.online
 santonswitchgears.com
@@ -1411,15 +1403,7 @@ scovio.app
 screzpagamentossellapagatfattura.shop
 scudoappinfoit.com
 scurtiserviziopagatasitehost.my.id
-sdait.fit
-sdit.us.cc
-sdlit.fit
-sdnit.fit
-sdoit.fit
 sdoit.it
-sdrit.fit
-sdsit.fit
-sdtit.fit
 sdvit.fit
 sdzwuq5ofzfxhbnkqnxeef5oyzjh1mhqdl2be.joewinn.com
 seamlessfluentcrossreliable.autos
@@ -1437,7 +1421,6 @@ securitys-activitysapps.com.helpsupportsapp.com
 selfpointonline.me
 selmamossefin.com
 send-am.it.com
-send.ilmiopatronato.org
 send.liit.fit
 send.trit.my
 sendlit.fit
@@ -1483,7 +1466,7 @@ sii.cl-facturas.lat
 sii.cl-notificacion.lat
 siiacess.lat
 siifactura-pdf.lat
-siit.us.cc
+silentfjord.top
 simplymethodsforsurprise.com
 sineshub.online
 singnet.lu.eu.org
@@ -1525,7 +1508,6 @@ squarespace.web.id
 squarespacedomainregistration.com
 ssecuresappsekut.com
 ssiegb.lat
-ssit.us.cc
 ssncit.fit
 stable-pearl.digital
 stahlsrental.com
@@ -1605,12 +1587,9 @@ tdaf76trdcsgsgeneraleservice.hosted.phplist.com
 te.st
 teculse.click
 tessera.sanitarias.cam
-tessera.sanitarla.cam
-tessera.sanitarla.us.cc
 tessera.sanltaria.cam
 tessera.sanltarias
 tessera.sanltarias.cam
-tessera.sanltarla.cam
 test.9a9ao.top
 test45.primefintechnologies.com
 teste.ihopu.com.br
@@ -1659,7 +1638,6 @@ tsit.us.cc
 turkticaret-servis-managerid9274290.amicibassottoclub.it
 tuttoaposto.info
 tv98tvj.24-solo.com
-tvit.my
 twi-pdf.lat
 twilightparadox.com
 txjlb2.top
@@ -1672,7 +1650,6 @@ ubakafrank8.workers.dev
 uc8c9838b6f3bad06023bce26d66.dl.dropboxusercontent.com
 udreypeter-so-n7-8-5-9-3.systeme.io
 ufstxcx7rdezlw9ve1bo049tyf0psuxt90l.johngoldbergphotography.com
-uhuee604.s3.amazonaws.com
 ultra-cl.robcospa.com
 ultra-pa1.robcospa.com
 ultra-proxied.ultra-cl-test.robcospa.com
@@ -1924,26 +1901,18 @@ www.n5zxgc8s.autos
 www.naipam.com
 www.ndait.fit
 www.ndiit.fit
-www.ndit.us.cc
 www.nditc.fit
 www.nditi.fit
 www.ndtit.fit
 www.ndvit.fit
 www.ndzit.fit
-www.neit.us.cc
 www.neuro-cinnamon.net
 www.ngjnb.com
-www.niit.us.cc
 www.noaifilms.com
 www.notforspoofing.net
 www.notfunk-nord.de
 www.noveldesign.ru
-www.nrit.us.cc
-www.nsit.us.cc
-www.ntit.us.cc
-www.nvit.us.cc
 www.nw126.top
-www.nxit.us.cc
 www.nyccumdumps.com
 www.omofuna.wiki
 www.oneworkcode.com
@@ -1992,12 +1961,10 @@ www.samsungpromotions.com
 www.saraswatistationers.com
 www.sbtrade.co.za
 www.scovio.app
-www.sdsit.fit
 www.selmamossefin.com
 www.sendlit.fit
 www.sesit.my
 www.shieldprotectzerofantastic.autos
-www.siit.us.cc
 www.sineshub.online
 www.sjjj2q.com
 www.skillwars.us
